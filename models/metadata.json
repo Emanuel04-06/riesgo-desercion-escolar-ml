@@ -1,0 +1,285 @@
+{
+  "umbrales": {
+    "KNN": 0.38,
+    "Arbol de Decision": 0.72,
+    "Random Forest": 0.62
+  },
+  "features": {
+    "num": [
+      "matricula_2024",
+      "var_matricula",
+      "matricula_2023",
+      "edad_promedio",
+      "pct_mujer",
+      "pct_discapacidad",
+      "pct_extranjeros",
+      "pct_sin_dni",
+      "pct_desaprobado",
+      "pct_recuperacion",
+      "pct_retiro_prev",
+      "pct_atraso_prev"
+    ],
+    "cat": [
+      "gestion",
+      "nivel"
+    ]
+  },
+  "resultados": {
+    "KNN": {
+      "Accuracy": 0.8906,
+      "Precision": 0.6525,
+      "Recall": 0.6561,
+      "F1": 0.6543,
+      "AUC": 0.86,
+      "t_entrenamiento_s": 0.072,
+      "t_inferencia_s": 0.313,
+      "t_inferencia_ms_por_registro": 0.0274,
+      "umbral": 0.38,
+      "Explicabilidad": "Bajo",
+      "F1_umbral_05": 0.6489
+    },
+    "Arbol de Decision": {
+      "Accuracy": 0.8978,
+      "Precision": 0.6681,
+      "Recall": 0.6999,
+      "F1": 0.6836,
+      "AUC": 0.9065,
+      "t_entrenamiento_s": 0.134,
+      "t_inferencia_s": 0.01,
+      "t_inferencia_ms_por_registro": 0.0009,
+      "umbral": 0.72,
+      "Explicabilidad": "Alto",
+      "F1_umbral_05": 0.6079
+    },
+    "Random Forest": {
+      "Accuracy": 0.9132,
+      "Precision": 0.7498,
+      "Recall": 0.675,
+      "F1": 0.7104,
+      "AUC": 0.9236,
+      "t_entrenamiento_s": 2.348,
+      "t_inferencia_s": 0.077,
+      "t_inferencia_ms_por_registro": 0.0068,
+      "umbral": 0.62,
+      "Explicabilidad": "Medio",
+      "F1_umbral_05": 0.7023
+    }
+  },
+  "variable_principal": "pct_atraso_prev",
+  "gestion": [
+    "Privada",
+    "Pública de gestión directa",
+    "Pública de gestión privada"
+  ],
+  "medianas": {
+    "matricula_2024": 65.0,
+    "var_matricula": -0.0127,
+    "matricula_2023": 66.0,
+    "edad_promedio": 8.8454,
+    "pct_mujer": 0.4835,
+    "pct_discapacidad": 0.0,
+    "pct_extranjeros": 0.0,
+    "pct_sin_dni": 0.0,
+    "pct_desaprobado": 0.0,
+    "pct_recuperacion": 0.0,
+    "pct_retiro_prev": 0.0,
+    "pct_atraso_prev": 0.012
+  },
+  "umbrales_target": {
+    "retiro": 0.03,
+    "atraso": 0.1
+  },
+  "perturbacion": {
+    "Base (sin perturbación)": {
+      "KNN": {
+        "Accuracy": 0.8906,
+        "Precision": 0.6525,
+        "Recall": 0.6561,
+        "F1": 0.6543,
+        "pct_predicho_alto": 0.1586
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.8978,
+        "Precision": 0.6681,
+        "Recall": 0.6999,
+        "F1": 0.6836,
+        "pct_predicho_alto": 0.1653
+      },
+      "Random Forest": {
+        "Accuracy": 0.9132,
+        "Precision": 0.7498,
+        "Recall": 0.675,
+        "F1": 0.7104,
+        "pct_predicho_alto": 0.142
+      }
+    },
+    "30% faltante (NaN → imputación)": {
+      "KNN": {
+        "Accuracy": 0.8803,
+        "Precision": 0.6395,
+        "Recall": 0.553,
+        "F1": 0.5931,
+        "pct_predicho_alto": 0.1364
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.8818,
+        "Precision": 0.6707,
+        "Recall": 0.4925,
+        "F1": 0.568,
+        "pct_predicho_alto": 0.1159
+      },
+      "Random Forest": {
+        "Accuracy": 0.895,
+        "Precision": 0.7584,
+        "Recall": 0.4908,
+        "F1": 0.596,
+        "pct_predicho_alto": 0.1021
+      }
+    },
+    "30% con ruido ±50%": {
+      "KNN": {
+        "Accuracy": 0.8882,
+        "Precision": 0.6461,
+        "Recall": 0.6439,
+        "F1": 0.645,
+        "pct_predicho_alto": 0.1572
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.897,
+        "Precision": 0.6661,
+        "Recall": 0.6961,
+        "F1": 0.6808,
+        "pct_predicho_alto": 0.1649
+      },
+      "Random Forest": {
+        "Accuracy": 0.9121,
+        "Precision": 0.7475,
+        "Recall": 0.6683,
+        "F1": 0.7057,
+        "pct_predicho_alto": 0.1411
+      }
+    },
+    "30% en ceros (falla de reporte)": {
+      "KNN": {
+        "Accuracy": 0.8806,
+        "Precision": 0.646,
+        "Recall": 0.5374,
+        "F1": 0.5867,
+        "pct_predicho_alto": 0.1313
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.8814,
+        "Precision": 0.6707,
+        "Recall": 0.4881,
+        "F1": 0.565,
+        "pct_predicho_alto": 0.1148
+      },
+      "Random Forest": {
+        "Accuracy": 0.8946,
+        "Precision": 0.7578,
+        "Recall": 0.4875,
+        "F1": 0.5933,
+        "pct_predicho_alto": 0.1015
+      }
+    },
+    "30% error de unidades (×100)": {
+      "KNN": {
+        "Accuracy": 0.7853,
+        "Precision": 0.401,
+        "Recall": 0.7316,
+        "F1": 0.5181,
+        "pct_predicho_alto": 0.2878
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.7896,
+        "Precision": 0.4103,
+        "Recall": 0.7637,
+        "F1": 0.5338,
+        "pct_predicho_alto": 0.2937
+      },
+      "Random Forest": {
+        "Accuracy": 0.8437,
+        "Precision": 0.5032,
+        "Recall": 0.741,
+        "F1": 0.5994,
+        "pct_predicho_alto": 0.2323
+      }
+    },
+    "Colegios inflados (matrícula ×10)": {
+      "KNN": {
+        "Accuracy": 0.8903,
+        "Precision": 0.7219,
+        "Recall": 0.4953,
+        "F1": 0.5875,
+        "pct_predicho_alto": 0.1082
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.8978,
+        "Precision": 0.6681,
+        "Recall": 0.6999,
+        "F1": 0.6836,
+        "pct_predicho_alto": 0.1653
+      },
+      "Random Forest": {
+        "Accuracy": 0.9137,
+        "Precision": 0.8083,
+        "Recall": 0.594,
+        "F1": 0.6848,
+        "pct_predicho_alto": 0.1159
+      }
+    },
+    "Fuera de rango (edad 25-40, nivel desconocido)": {
+      "KNN": {
+        "Accuracy": 0.7118,
+        "Precision": 0.3348,
+        "Recall": 0.838,
+        "F1": 0.4785,
+        "pct_predicho_alto": 0.3949
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.8924,
+        "Precision": 0.6404,
+        "Recall": 0.7249,
+        "F1": 0.68,
+        "pct_predicho_alto": 0.1786
+      },
+      "Random Forest": {
+        "Accuracy": 0.897,
+        "Precision": 0.6587,
+        "Recall": 0.7205,
+        "F1": 0.6882,
+        "pct_predicho_alto": 0.1726
+      }
+    }
+  },
+  "giro": {
+    "Sin escalado": {
+      "Accuracy": 0.8308,
+      "Precision": 0.4588,
+      "Recall": 0.4049,
+      "F1": 0.4302,
+      "AUC": 0.7394
+    },
+    "StandardScaler": {
+      "Accuracy": 0.8906,
+      "Precision": 0.6525,
+      "Recall": 0.6561,
+      "F1": 0.6543,
+      "AUC": 0.86
+    },
+    "MinMaxScaler": {
+      "Accuracy": 0.8931,
+      "Precision": 0.662,
+      "Recall": 0.6583,
+      "F1": 0.6602,
+      "AUC": 0.8642
+    },
+    "RobustScaler": {
+      "Accuracy": 0.8882,
+      "Precision": 0.6461,
+      "Recall": 0.6439,
+      "F1": 0.645,
+      "AUC": 0.8503
+    }
+  }
+}

@@ -1,0 +1,1024 @@
+{
+  "info_raw": {
+    "filas_2024": 535137,
+    "columnas": 26,
+    "filas_2023": 544834,
+    "columnas_lista": [
+      "cod_mod",
+      "anexo",
+      "Nombre",
+      "gestion",
+      "id_nivel",
+      "dsc_nivel",
+      "Edad",
+      "TipoDiscaIntegrada",
+      "TotalEstudiantes",
+      "Discapacidad",
+      "Mujer",
+      "Hombre",
+      "Venezolanos",
+      "Peruanos",
+      "Extranjeros",
+      "DNI_validado",
+      "DNI_SinValidar",
+      "No_DNI",
+      "Aprobado",
+      "Desaprobado",
+      "Retirado",
+      "Fallecido",
+      "RequiereRecuperacion",
+      "Matriculado",
+      "PostergaEvaluacion",
+      "tot_atraso"
+    ],
+    "nulos_2024": {
+      "Edad": 1,
+      "TipoDiscaIntegrada": 473294
+    },
+    "niveles_2024": {
+      "Primaria": 258523,
+      "Secundaria": 125677,
+      "Inicial - Jardín": 100255,
+      "Inicial no escolarizado": 42109,
+      "Inicial - Cuna-Jardín": 8513,
+      "Inicial - Cuna": 60
+    },
+    "gestion_2024": {
+      "Pública de gestión directa": 407028,
+      "Privada": 119803,
+      "Pública de gestión privada": 8306
+    },
+    "describe_2024": {
+      "cod_mod": {
+        "count": 535137.0,
+        "mean": 1146645.228,
+        "std": 857633.206,
+        "min": 1506.0,
+        "25%": 498881.0,
+        "50%": 1023191.0,
+        "75%": 1537299.0,
+        "max": 9999609.0
+      },
+      "anexo": {
+        "count": 535137.0,
+        "mean": 0.0,
+        "std": 0.009,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 2.0
+      },
+      "Edad": {
+        "count": 535136.0,
+        "mean": 8.884,
+        "std": 4.391,
+        "min": 0.0,
+        "25%": 5.0,
+        "50%": 9.0,
+        "75%": 12.0,
+        "max": 18.0
+      },
+      "TotalEstudiantes": {
+        "count": 535137.0,
+        "mean": 15.237,
+        "std": 29.067,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 5.0,
+        "75%": 15.0,
+        "max": 709.0
+      },
+      "Discapacidad": {
+        "count": 535137.0,
+        "mean": 0.135,
+        "std": 0.421,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 17.0
+      },
+      "Mujer": {
+        "count": 535137.0,
+        "mean": 7.488,
+        "std": 15.344,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 2.0,
+        "75%": 7.0,
+        "max": 481.0
+      },
+      "Hombre": {
+        "count": 535137.0,
+        "mean": 7.749,
+        "std": 15.541,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 3.0,
+        "75%": 8.0,
+        "max": 709.0
+      },
+      "Venezolanos": {
+        "count": 535137.0,
+        "mean": 0.224,
+        "std": 1.328,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 58.0
+      },
+      "Peruanos": {
+        "count": 535137.0,
+        "mean": 14.911,
+        "std": 28.35,
+        "min": 0.0,
+        "25%": 2.0,
+        "50%": 5.0,
+        "75%": 15.0,
+        "max": 704.0
+      },
+      "Extranjeros": {
+        "count": 535137.0,
+        "mean": 0.102,
+        "std": 0.492,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 28.0
+      },
+      "DNI_validado": {
+        "count": 535137.0,
+        "mean": 14.862,
+        "std": 28.378,
+        "min": 0.0,
+        "25%": 2.0,
+        "50%": 5.0,
+        "75%": 15.0,
+        "max": 706.0
+      },
+      "DNI_SinValidar": {
+        "count": 535137.0,
+        "mean": 0.007,
+        "std": 0.094,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 5.0
+      },
+      "No_DNI": {
+        "count": 535137.0,
+        "mean": 0.367,
+        "std": 1.583,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 61.0
+      },
+      "Aprobado": {
+        "count": 535137.0,
+        "mean": 14.599,
+        "std": 27.816,
+        "min": 0.0,
+        "25%": 2.0,
+        "50%": 5.0,
+        "75%": 14.0,
+        "max": 674.0
+      },
+      "Desaprobado": {
+        "count": 535137.0,
+        "mean": 0.451,
+        "std": 2.086,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 108.0
+      },
+      "Retirado": {
+        "count": 535137.0,
+        "mean": 0.096,
+        "std": 0.7,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 57.0
+      },
+      "Fallecido": {
+        "count": 535137.0,
+        "mean": 0.003,
+        "std": 0.053,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 3.0
+      },
+      "RequiereRecuperacion": {
+        "count": 535137.0,
+        "mean": 0.055,
+        "std": 1.067,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 132.0
+      },
+      "Matriculado": {
+        "count": 535137.0,
+        "mean": 0.031,
+        "std": 1.102,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 293.0
+      },
+      "PostergaEvaluacion": {
+        "count": 535137.0,
+        "mean": 0.001,
+        "std": 0.072,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 25.0
+      },
+      "tot_atraso": {
+        "count": 535137.0,
+        "mean": 0.367,
+        "std": 1.665,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 117.0
+      }
+    },
+    "servicios_2024": 53502,
+    "servicios_con_historia": 52919
+  },
+  "limpieza": {
+    "inicial": 53502,
+    "tras_min_estudiantes": 45710,
+    "sin_historia_2023": 431,
+    "valores_pct_recortados": 0,
+    "duplicados": 0,
+    "final": 45710,
+    "prevalencia_riesgo_alto": 0.157799168672063,
+    "nulos_por_variable": {
+      "matricula_2024": 0,
+      "var_matricula": 431,
+      "matricula_2023": 431,
+      "edad_promedio": 431,
+      "pct_mujer": 431,
+      "pct_discapacidad": 431,
+      "pct_extranjeros": 431,
+      "pct_sin_dni": 431,
+      "pct_desaprobado": 431,
+      "pct_recuperacion": 431,
+      "pct_retiro_prev": 431,
+      "pct_atraso_prev": 431
+    }
+  },
+  "tuning": {
+    "KNN": {
+      "best_params": {
+        "clf__n_neighbors": 5
+      },
+      "cv_f1": 0.6306,
+      "grid": {
+        "clf__n_neighbors": [
+          "5",
+          "15",
+          "31",
+          "51"
+        ]
+      },
+      "cv_resultados": [
+        0.6306,
+        0.6233,
+        0.6226,
+        0.6073
+      ]
+    },
+    "Arbol de Decision": {
+      "best_params": {
+        "clf__max_depth": 4
+      },
+      "cv_f1": 0.6487,
+      "grid": {
+        "clf__max_depth": [
+          "4",
+          "6",
+          "8",
+          "12",
+          "None"
+        ]
+      },
+      "cv_resultados": [
+        0.6487,
+        0.6253,
+        0.6214,
+        0.6056,
+        0.6032
+      ]
+    },
+    "Random Forest": {
+      "best_params": {
+        "clf__max_depth": null,
+        "clf__n_estimators": 200
+      },
+      "cv_f1": 0.6838,
+      "grid": {
+        "clf__max_depth": [
+          "8",
+          "14",
+          "None"
+        ],
+        "clf__n_estimators": [
+          "100",
+          "200"
+        ]
+      },
+      "cv_resultados": [
+        0.6586,
+        0.6587,
+        0.6834,
+        0.6819,
+        0.6834,
+        0.6838
+      ]
+    }
+  },
+  "resultados": {
+    "KNN": {
+      "Accuracy": 0.8906,
+      "Precision": 0.6525,
+      "Recall": 0.6561,
+      "F1": 0.6543,
+      "AUC": 0.86,
+      "t_entrenamiento_s": 0.072,
+      "t_inferencia_s": 0.313,
+      "t_inferencia_ms_por_registro": 0.0274,
+      "umbral": 0.38,
+      "Explicabilidad": "Bajo",
+      "F1_umbral_05": 0.6489
+    },
+    "Arbol de Decision": {
+      "Accuracy": 0.8978,
+      "Precision": 0.6681,
+      "Recall": 0.6999,
+      "F1": 0.6836,
+      "AUC": 0.9065,
+      "t_entrenamiento_s": 0.134,
+      "t_inferencia_s": 0.01,
+      "t_inferencia_ms_por_registro": 0.0009,
+      "umbral": 0.72,
+      "Explicabilidad": "Alto",
+      "F1_umbral_05": 0.6079
+    },
+    "Random Forest": {
+      "Accuracy": 0.9132,
+      "Precision": 0.7498,
+      "Recall": 0.675,
+      "F1": 0.7104,
+      "AUC": 0.9236,
+      "t_entrenamiento_s": 2.348,
+      "t_inferencia_s": 0.077,
+      "t_inferencia_ms_por_registro": 0.0068,
+      "umbral": 0.62,
+      "Explicabilidad": "Medio",
+      "F1_umbral_05": 0.7023
+    }
+  },
+  "matrices_confusion": {
+    "KNN": [
+      [
+        8995,
+        630
+      ],
+      [
+        620,
+        1183
+      ]
+    ],
+    "Arbol de Decision": [
+      [
+        8998,
+        627
+      ],
+      [
+        541,
+        1262
+      ]
+    ],
+    "Random Forest": [
+      [
+        9219,
+        406
+      ],
+      [
+        586,
+        1217
+      ]
+    ]
+  },
+  "giro_escalado": {
+    "Sin escalado": {
+      "Accuracy": 0.8308,
+      "Precision": 0.4588,
+      "Recall": 0.4049,
+      "F1": 0.4302,
+      "AUC": 0.7394
+    },
+    "StandardScaler": {
+      "Accuracy": 0.8906,
+      "Precision": 0.6525,
+      "Recall": 0.6561,
+      "F1": 0.6543,
+      "AUC": 0.86
+    },
+    "MinMaxScaler": {
+      "Accuracy": 0.8931,
+      "Precision": 0.662,
+      "Recall": 0.6583,
+      "F1": 0.6602,
+      "AUC": 0.8642
+    },
+    "RobustScaler": {
+      "Accuracy": 0.8882,
+      "Precision": 0.6461,
+      "Recall": 0.6439,
+      "F1": 0.645,
+      "AUC": 0.8503
+    },
+    "contribucion_distancia": {
+      "Sin escalado": {
+        "matricula_2024": 0.49696,
+        "var_matricula": 0.0,
+        "matricula_2023": 0.50295,
+        "edad_promedio": 9e-05,
+        "pct_mujer": 0.0,
+        "pct_discapacidad": 0.0,
+        "pct_extranjeros": 0.0,
+        "pct_sin_dni": 0.0,
+        "pct_desaprobado": 0.0,
+        "pct_recuperacion": 0.0,
+        "pct_retiro_prev": 0.0,
+        "pct_atraso_prev": 0.0
+      },
+      "StandardScaler": {
+        "matricula_2024": 0.07565,
+        "var_matricula": 0.0828,
+        "matricula_2023": 0.076,
+        "edad_promedio": 0.08428,
+        "pct_mujer": 0.08539,
+        "pct_discapacidad": 0.07003,
+        "pct_extranjeros": 0.08881,
+        "pct_sin_dni": 0.08946,
+        "pct_desaprobado": 0.07723,
+        "pct_recuperacion": 0.1154,
+        "pct_retiro_prev": 0.06734,
+        "pct_atraso_prev": 0.08761
+      }
+    },
+    "ejemplo_colegio": {
+      "matricula_2024": 285,
+      "edad_promedio": 13.677,
+      "pct_atraso_prev": 0.004,
+      "pct_retiro_prev": 0.009
+    },
+    "vecinos": {
+      "Sin escalado": [
+        {
+          "matricula_2024": 281,
+          "edad_promedio": 14.121,
+          "pct_atraso_prev": 0.134,
+          "pct_retiro_prev": 0.0,
+          "riesgo_real": 1
+        },
+        {
+          "matricula_2024": 284,
+          "edad_promedio": 8.838,
+          "pct_atraso_prev": 0.021,
+          "pct_retiro_prev": 0.03,
+          "riesgo_real": 0
+        },
+        {
+          "matricula_2024": 286,
+          "edad_promedio": 13.583,
+          "pct_atraso_prev": 0.004,
+          "pct_retiro_prev": 0.012,
+          "riesgo_real": 0
+        },
+        {
+          "matricula_2024": 279,
+          "edad_promedio": 13.609,
+          "pct_atraso_prev": 0.017,
+          "pct_retiro_prev": 0.021,
+          "riesgo_real": 0
+        },
+        {
+          "matricula_2024": 292,
+          "edad_promedio": 14.427,
+          "pct_atraso_prev": 0.251,
+          "pct_retiro_prev": 0.0,
+          "riesgo_real": 1
+        }
+      ],
+      "StandardScaler": [
+        {
+          "matricula_2024": 295,
+          "edad_promedio": 13.793,
+          "pct_atraso_prev": 0.0,
+          "pct_retiro_prev": 0.004,
+          "riesgo_real": 0
+        },
+        {
+          "matricula_2024": 263,
+          "edad_promedio": 13.928,
+          "pct_atraso_prev": 0.0,
+          "pct_retiro_prev": 0.009,
+          "riesgo_real": 0
+        },
+        {
+          "matricula_2024": 347,
+          "edad_promedio": 13.417,
+          "pct_atraso_prev": 0.0,
+          "pct_retiro_prev": 0.0,
+          "riesgo_real": 0
+        },
+        {
+          "matricula_2024": 282,
+          "edad_promedio": 13.674,
+          "pct_atraso_prev": 0.0,
+          "pct_retiro_prev": 0.0,
+          "riesgo_real": 0
+        },
+        {
+          "matricula_2024": 241,
+          "edad_promedio": 13.904,
+          "pct_atraso_prev": 0.01,
+          "pct_retiro_prev": 0.005,
+          "riesgo_real": 0
+        }
+      ]
+    }
+  },
+  "perturbacion": {
+    "Base (sin perturbación)": {
+      "KNN": {
+        "Accuracy": 0.8906,
+        "Precision": 0.6525,
+        "Recall": 0.6561,
+        "F1": 0.6543,
+        "pct_predicho_alto": 0.1586
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.8978,
+        "Precision": 0.6681,
+        "Recall": 0.6999,
+        "F1": 0.6836,
+        "pct_predicho_alto": 0.1653
+      },
+      "Random Forest": {
+        "Accuracy": 0.9132,
+        "Precision": 0.7498,
+        "Recall": 0.675,
+        "F1": 0.7104,
+        "pct_predicho_alto": 0.142
+      }
+    },
+    "30% faltante (NaN → imputación)": {
+      "KNN": {
+        "Accuracy": 0.8803,
+        "Precision": 0.6395,
+        "Recall": 0.553,
+        "F1": 0.5931,
+        "pct_predicho_alto": 0.1364
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.8818,
+        "Precision": 0.6707,
+        "Recall": 0.4925,
+        "F1": 0.568,
+        "pct_predicho_alto": 0.1159
+      },
+      "Random Forest": {
+        "Accuracy": 0.895,
+        "Precision": 0.7584,
+        "Recall": 0.4908,
+        "F1": 0.596,
+        "pct_predicho_alto": 0.1021
+      }
+    },
+    "30% con ruido ±50%": {
+      "KNN": {
+        "Accuracy": 0.8882,
+        "Precision": 0.6461,
+        "Recall": 0.6439,
+        "F1": 0.645,
+        "pct_predicho_alto": 0.1572
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.897,
+        "Precision": 0.6661,
+        "Recall": 0.6961,
+        "F1": 0.6808,
+        "pct_predicho_alto": 0.1649
+      },
+      "Random Forest": {
+        "Accuracy": 0.9121,
+        "Precision": 0.7475,
+        "Recall": 0.6683,
+        "F1": 0.7057,
+        "pct_predicho_alto": 0.1411
+      }
+    },
+    "30% en ceros (falla de reporte)": {
+      "KNN": {
+        "Accuracy": 0.8806,
+        "Precision": 0.646,
+        "Recall": 0.5374,
+        "F1": 0.5867,
+        "pct_predicho_alto": 0.1313
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.8814,
+        "Precision": 0.6707,
+        "Recall": 0.4881,
+        "F1": 0.565,
+        "pct_predicho_alto": 0.1148
+      },
+      "Random Forest": {
+        "Accuracy": 0.8946,
+        "Precision": 0.7578,
+        "Recall": 0.4875,
+        "F1": 0.5933,
+        "pct_predicho_alto": 0.1015
+      }
+    },
+    "30% error de unidades (×100)": {
+      "KNN": {
+        "Accuracy": 0.7853,
+        "Precision": 0.401,
+        "Recall": 0.7316,
+        "F1": 0.5181,
+        "pct_predicho_alto": 0.2878
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.7896,
+        "Precision": 0.4103,
+        "Recall": 0.7637,
+        "F1": 0.5338,
+        "pct_predicho_alto": 0.2937
+      },
+      "Random Forest": {
+        "Accuracy": 0.8437,
+        "Precision": 0.5032,
+        "Recall": 0.741,
+        "F1": 0.5994,
+        "pct_predicho_alto": 0.2323
+      }
+    },
+    "Colegios inflados (matrícula ×10)": {
+      "KNN": {
+        "Accuracy": 0.8903,
+        "Precision": 0.7219,
+        "Recall": 0.4953,
+        "F1": 0.5875,
+        "pct_predicho_alto": 0.1082
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.8978,
+        "Precision": 0.6681,
+        "Recall": 0.6999,
+        "F1": 0.6836,
+        "pct_predicho_alto": 0.1653
+      },
+      "Random Forest": {
+        "Accuracy": 0.9137,
+        "Precision": 0.8083,
+        "Recall": 0.594,
+        "F1": 0.6848,
+        "pct_predicho_alto": 0.1159
+      }
+    },
+    "Fuera de rango (edad 25-40, nivel desconocido)": {
+      "KNN": {
+        "Accuracy": 0.7118,
+        "Precision": 0.3348,
+        "Recall": 0.838,
+        "F1": 0.4785,
+        "pct_predicho_alto": 0.3949
+      },
+      "Arbol de Decision": {
+        "Accuracy": 0.8924,
+        "Precision": 0.6404,
+        "Recall": 0.7249,
+        "F1": 0.68,
+        "pct_predicho_alto": 0.1786
+      },
+      "Random Forest": {
+        "Accuracy": 0.897,
+        "Precision": 0.6587,
+        "Recall": 0.7205,
+        "F1": 0.6882,
+        "pct_predicho_alto": 0.1726
+      }
+    }
+  },
+  "curva_degradacion": {
+    "0": {
+      "KNN": 0.6543,
+      "Arbol de Decision": 0.6836,
+      "Random Forest": 0.7104
+    },
+    "0.1": {
+      "KNN": 0.6299,
+      "Arbol de Decision": 0.6434,
+      "Random Forest": 0.6714
+    },
+    "0.2": {
+      "KNN": 0.6215,
+      "Arbol de Decision": 0.6154,
+      "Random Forest": 0.6401
+    },
+    "0.3": {
+      "KNN": 0.5991,
+      "Arbol de Decision": 0.5771,
+      "Random Forest": 0.6097
+    },
+    "0.4": {
+      "KNN": 0.5662,
+      "Arbol de Decision": 0.5184,
+      "Random Forest": 0.544
+    },
+    "0.5": {
+      "KNN": 0.5421,
+      "Arbol de Decision": 0.4646,
+      "Random Forest": 0.497
+    },
+    "0.6": {
+      "KNN": 0.5209,
+      "Arbol de Decision": 0.4072,
+      "Random Forest": 0.4363
+    }
+  },
+  "variable_principal": "pct_atraso_prev",
+  "importancias_rf": {
+    "pct_atraso_prev": 0.3277,
+    "edad_promedio": 0.152,
+    "pct_desaprobado": 0.074,
+    "matricula_2024": 0.0488,
+    "nivel_Primaria": 0.0487,
+    "pct_sin_dni": 0.0452,
+    "var_matricula": 0.0441,
+    "nivel_Secundaria": 0.0431,
+    "pct_retiro_prev": 0.043,
+    "matricula_2023": 0.0405,
+    "pct_mujer": 0.0338,
+    "pct_extranjeros": 0.0275,
+    "pct_discapacidad": 0.0213,
+    "gestion_Pública de gestión directa": 0.0185,
+    "gestion_Privada": 0.0155,
+    "pct_recuperacion": 0.0023,
+    "missingindicator_pct_extranjeros": 0.0017,
+    "missingindicator_pct_retiro_prev": 0.0016,
+    "missingindicator_edad_promedio": 0.0014,
+    "missingindicator_var_matricula": 0.0013,
+    "missingindicator_pct_mujer": 0.0013,
+    "missingindicator_pct_desaprobado": 0.0013,
+    "missingindicator_pct_atraso_prev": 0.0012,
+    "missingindicator_matricula_2023": 0.0012,
+    "missingindicator_pct_recuperacion": 0.0012,
+    "missingindicator_pct_sin_dni": 0.001,
+    "missingindicator_pct_discapacidad": 0.0006,
+    "gestion_Pública de gestión privada": 0.0003
+  },
+  "reglas_arbol": "|--- pct_atraso_prev <= 0.06\n|   |--- pct_atraso_prev <= 0.01\n|   |   |--- matricula_2024 <= 33.50\n|   |   |   |--- gestion_Privada <= 0.50\n|   |   |   |   |--- class: 0\n|   |   |   |--- gestion_Privada >  0.50\n|   |   |   |   |--- class: 0\n|   |   |--- matricula_2024 >  33.50\n|   |   |   |--- pct_retiro_prev <= 0.03\n|   |   |   |   |--- class: 0\n|   |   |   |--- pct_retiro_prev >  0.03\n|   |   |   |   |--- class: 0\n|   |--- pct_atraso_prev >  0.01\n|   |   |--- missingindicator_pct_desaprobado <= 0.50\n|   |   |   |--- pct_retiro_prev <= 0.02\n|   |   |   |   |--- class: 0\n|   |   |   |--- pct_retiro_prev >  0.02\n|   |   |   |   |--- class: 1\n|   |   |--- missingindicator_pct_desaprobado >  0.50\n|   |   |   |--- gestion_Pública de gestión directa <= 0.50\n|   |   |   |   |--- class: 0\n|   |   |   |--- gestion_Pública de gestión directa >  0.50\n|   |   |   |   |--- class: 1\n|--- pct_atraso_prev >  0.06\n|   |--- pct_atraso_prev <= 0.10\n|   |   |--- pct_desaprobado <= 0.08\n|   |   |   |--- pct_retiro_prev <= 0.03\n|   |   |   |   |--- class: 1\n|   |   |   |--- pct_retiro_prev >  0.03\n|   |   |   |   |--- class: 1\n|   |   |--- pct_desaprobado >  0.08\n|   |   |   |--- edad_promedio <= 9.26\n|   |   |   |   |--- class: 1\n|   |   |   |--- edad_promedio >  9.26\n|   |   |   |   |--- class: 1\n|   |--- pct_atraso_prev >  0.10\n|   |   |--- pct_atraso_prev <= 0.15\n|   |   |   |--- pct_desaprobado <= 0.01\n|   |   |   |   |--- class: 1\n|   |   |   |--- pct_desaprobado >  0.01\n|   |   |   |   |--- class: 1\n|   |   |--- pct_atraso_prev >  0.15\n|   |   |   |--- edad_promedio <= 9.56\n|   |   |   |   |--- class: 1\n|   |   |   |--- edad_promedio >  9.56\n|   |   |   |   |--- class: 1\n",
+  "corr_target": {
+    "matricula_2024": -0.066,
+    "var_matricula": 0.053,
+    "matricula_2023": -0.07,
+    "edad_promedio": 0.385,
+    "pct_mujer": -0.021,
+    "pct_discapacidad": 0.017,
+    "pct_extranjeros": -0.133,
+    "pct_sin_dni": 0.112,
+    "pct_desaprobado": 0.245,
+    "pct_recuperacion": 0.023,
+    "pct_retiro_prev": 0.113,
+    "pct_atraso_prev": 0.504,
+    "tasa_retiro_2024": 0.311,
+    "tasa_atraso_2024": 0.566,
+    "riesgo_alto": 1.0
+  },
+  "corr_top_pares": [
+    [
+      "matricula_2024",
+      "matricula_2023",
+      0.984
+    ],
+    [
+      "pct_atraso_prev",
+      "tasa_atraso_2024",
+      0.792
+    ],
+    [
+      "tasa_atraso_2024",
+      "riesgo_alto",
+      0.566
+    ],
+    [
+      "edad_promedio",
+      "pct_atraso_prev",
+      0.557
+    ],
+    [
+      "pct_extranjeros",
+      "pct_sin_dni",
+      0.548
+    ],
+    [
+      "edad_promedio",
+      "tasa_atraso_2024",
+      0.532
+    ],
+    [
+      "matricula_2023",
+      "pct_extranjeros",
+      0.51
+    ],
+    [
+      "matricula_2024",
+      "pct_extranjeros",
+      0.506
+    ],
+    [
+      "pct_atraso_prev",
+      "riesgo_alto",
+      0.504
+    ],
+    [
+      "pct_desaprobado",
+      "tasa_atraso_2024",
+      0.412
+    ]
+  ],
+  "n_train": 34282,
+  "n_test": 11428,
+  "umbrales_target": {
+    "retiro": 0.03,
+    "atraso": 0.1
+  },
+  "features": {
+    "num": [
+      "matricula_2024",
+      "var_matricula",
+      "matricula_2023",
+      "edad_promedio",
+      "pct_mujer",
+      "pct_discapacidad",
+      "pct_extranjeros",
+      "pct_sin_dni",
+      "pct_desaprobado",
+      "pct_recuperacion",
+      "pct_retiro_prev",
+      "pct_atraso_prev"
+    ],
+    "cat": [
+      "gestion",
+      "nivel"
+    ]
+  },
+  "describe_modelo": {
+    "matricula_2024": {
+      "count": 45710.0,
+      "mean": 142.055,
+      "std": 209.6357,
+      "min": 10.0,
+      "25%": 28.0,
+      "50%": 65.0,
+      "75%": 153.0,
+      "max": 3479.0
+    },
+    "var_matricula": {
+      "count": 45279.0,
+      "mean": 0.0155,
+      "std": 0.3029,
+      "min": -0.9338,
+      "25%": -0.093,
+      "50%": -0.0127,
+      "75%": 0.0654,
+      "max": 5.0
+    },
+    "matricula_2023": {
+      "count": 45279.0,
+      "mean": 143.6806,
+      "std": 211.2156,
+      "min": 1.0,
+      "25%": 30.0,
+      "50%": 66.0,
+      "75%": 154.0,
+      "max": 3616.0
+    },
+    "edad_promedio": {
+      "count": 45279.0,
+      "mean": 10.4621,
+      "std": 2.6347,
+      "min": 6.0,
+      "25%": 8.5439,
+      "50%": 8.8454,
+      "75%": 13.9065,
+      "max": 18.0
+    },
+    "pct_mujer": {
+      "count": 45279.0,
+      "mean": 0.4837,
+      "std": 0.1019,
+      "min": 0.0,
+      "25%": 0.4375,
+      "50%": 0.4835,
+      "75%": 0.5253,
+      "max": 1.0
+    },
+    "pct_discapacidad": {
+      "count": 45279.0,
+      "mean": 0.0134,
+      "std": 0.0292,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0157,
+      "max": 1.0
+    },
+    "pct_extranjeros": {
+      "count": 45279.0,
+      "mean": 0.0145,
+      "std": 0.0375,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0133,
+      "max": 1.0
+    },
+    "pct_sin_dni": {
+      "count": 45279.0,
+      "mean": 0.0249,
+      "std": 0.0639,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0227,
+      "max": 1.0
+    },
+    "pct_desaprobado": {
+      "count": 45279.0,
+      "mean": 0.036,
+      "std": 0.0647,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0476,
+      "max": 0.7391
+    },
+    "pct_recuperacion": {
+      "count": 45279.0,
+      "mean": 0.0013,
+      "std": 0.0111,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 0.4
+    },
+    "pct_retiro_prev": {
+      "count": 45279.0,
+      "mean": 0.0085,
+      "std": 0.0291,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "pct_atraso_prev": {
+      "count": 45279.0,
+      "mean": 0.0426,
+      "std": 0.0777,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.012,
+      "75%": 0.0526,
+      "max": 1.0
+    }
+  },
+  "tiempo_total_s": 41.9
+}
