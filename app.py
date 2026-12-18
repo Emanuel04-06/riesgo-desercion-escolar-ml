@@ -18,7 +18,7 @@ st.set_page_config(page_title="Riesgo de deserción escolar | Caso 5", page_icon
 # ----------------------------------------------------------------- estilos
 st.html("""
 <style>
-.block-container {padding-top: 2.6rem; padding-bottom: 1rem; max-width: 1400px;}
+.block-container {padding-top: 3.6rem; padding-bottom: 1rem; max-width: 1400px;}
 footer {visibility: hidden;}
 /* Menú de pestañas: sin scroll horizontal, pestañas repartidas en todo el ancho */
 div[data-testid="stTabs"] [role="tablist"] {
