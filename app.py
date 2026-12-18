@@ -15,27 +15,47 @@ MODELS = ROOT / "models"
 st.set_page_config(page_title="Riesgo de deserción escolar | Caso 5", page_icon=":material/school:",
                    layout="wide")
 
+# ----------------------------------------------------------------- tema (claro / oscuro)
+TEMA = st.context.theme.type or "dark"
+OSCURO = TEMA == "dark"
+T = (dict(panel="#141C2F", borde="#222C44", tab="#AEB8CC", tab_sel="#A9C4FF", sel_bg="rgba(91,141,239,.18)",
+          hover="rgba(255,255,255,.04)", sub="#93A0B8", grid="#24304A", dom="#3A4763", eje="#AEB8CC",
+          texto="#E5E9F2", celda="#141C2F")
+     if OSCURO else
+     dict(panel="#FFFFFF", borde="#D9E0EC", tab="#4B5870", tab_sel="#1E4FB8", sel_bg="rgba(47,111,228,.12)",
+          hover="rgba(15,23,42,.04)", sub="#5B6780", grid="#E3E8F1", dom="#C5CEDD", eje="#4B5870",
+          texto="#0F172A", celda="#EEF2F8"))
+CLAVE_TEMA = "'stActiveTheme-' + window.location.pathname + '-v2'"
+
+# Primera visita: el tema por defecto es oscuro (si el usuario no eligió otro).
+st.html(f"""<script>
+(function() {{ const k = {CLAVE_TEMA};
+  const v = localStorage.getItem(k);
+  if (!v || v === '"System"') {{ localStorage.setItem(k, JSON.stringify('Dark'));
+    if ({'false' if OSCURO else 'true'}) window.location.reload(); }} }})();
+</script>""", unsafe_allow_javascript=True)
+
 # ----------------------------------------------------------------- estilos
-st.html("""
+st.html(f"""
 <style>
-.block-container {padding-top: 3.6rem; padding-bottom: 1rem; max-width: 1400px;}
-footer {visibility: hidden;}
+.block-container {{padding-top: 3.6rem; padding-bottom: 1rem; max-width: 1400px;}}
+footer {{visibility: hidden;}}
 /* Menú de pestañas: sin scroll horizontal, pestañas repartidas en todo el ancho */
-div[data-testid="stTabs"] [role="tablist"] {
+div[data-testid="stTabs"] [role="tablist"] {{
   overflow: visible !important; flex-wrap: wrap; gap: .35rem; scrollbar-width: none;
-  background: #141C2F; border: 1px solid #222C44; border-radius: .7rem; padding: .3rem;}
-div[data-testid="stTabs"] [role="tablist"]::-webkit-scrollbar {display: none;}
-div[data-testid="stTabs"] [role="tab"] {
+  background: {T['panel']}; border: 1px solid {T['borde']}; border-radius: .7rem; padding: .3rem;}}
+div[data-testid="stTabs"] [role="tablist"]::-webkit-scrollbar {{display: none;}}
+div[data-testid="stTabs"] [role="tab"] {{
   flex: 1 1 0; display: flex; justify-content: center; padding: .5rem .75rem; margin: 0 !important;
-  border-radius: .5rem; color: #AEB8CC; transition: background .15s;}
-div[data-testid="stTabs"] [role="tab"] p {font-size: .95rem; font-weight: 600; margin: 0;}
-div[data-testid="stTabs"] [role="tab"]:hover {background: rgba(255,255,255,.04);}
-div[data-testid="stTabs"] [role="tab"][aria-selected="true"] {background: rgba(91,141,239,.18); color: #A9C4FF;}
-div[data-testid="stTabs"] .react-aria-SelectionIndicator {display: none;}
-div[data-testid="stTabs"] [role="tabpanel"] {overflow: visible !important;}
-h1 {font-size: 1.75rem !important; padding: 0 !important;}
-.subt {color: #93A0B8; font-size: .9rem; margin-top: -.35rem;}
-div[data-testid="stSlider"] {padding-bottom: 0;}
+  border-radius: .5rem; color: {T['tab']}; transition: background .15s;}}
+div[data-testid="stTabs"] [role="tab"] p {{font-size: .95rem; font-weight: 600; margin: 0;}}
+div[data-testid="stTabs"] [role="tab"]:hover {{background: {T['hover']};}}
+div[data-testid="stTabs"] [role="tab"][aria-selected="true"] {{background: {T['sel_bg']}; color: {T['tab_sel']};}}
+div[data-testid="stTabs"] .react-aria-SelectionIndicator {{display: none;}}
+div[data-testid="stTabs"] [role="tabpanel"] {{overflow: visible !important;}}
+h1 {{font-size: 1.75rem !important; padding: 0 !important;}}
+.subt {{color: {T['sub']}; font-size: .9rem; margin-top: -.35rem;}}
+div[data-testid="stSlider"] {{padding-bottom: 0;}}
 </style>
 """)
 
@@ -93,11 +113,16 @@ atraso 22%, retiro 6%, desaprobados 12%, recuperación 8%. Los tres modelos debe
 
 
 # ----------------------------------------------------------------- encabezado
-h1, h2 = st.columns([0.82, 0.18], vertical_alignment="center")
+h1, h3, h2 = st.columns([0.66, 0.17, 0.17], vertical_alignment="center")
 with h1:
     st.title(":material/school: Riesgo de deserción y atraso escolar")
     st.html('<div class="subt">Caso 5 · Datos abiertos MINEDU (SIAGIE) 2023→2024 · '
             'KNN vs. Árbol de Decisión vs. Random Forest</div>')
+with h3:
+    if st.button("Modo claro" if OSCURO else "Modo oscuro",
+                 icon=":material/light_mode:" if OSCURO else ":material/dark_mode:", width="stretch"):
+        st.html(f"""<script>localStorage.setItem({CLAVE_TEMA}, JSON.stringify('{"Light" if OSCURO else "Dark"}'));
+window.location.reload();</script>""", unsafe_allow_javascript=True)
 with h2:
     if st.button("Cómo usar", icon=":material/error:", width="stretch"):
         ayuda()
@@ -205,8 +230,8 @@ with tab2:
 # ----------------------------------------------------------------- utilidades de graficos
 def base_chart(c, h=280):
     return c.properties(height=h).configure_view(strokeWidth=0).configure_axis(
-        gridColor="#24304A", domainColor="#3A4763", labelColor="#AEB8CC", titleColor="#AEB8CC"
-    ).configure_legend(labelColor="#E5E9F2", titleColor="#AEB8CC", orient="bottom")
+        gridColor=T["grid"], domainColor=T["dom"], labelColor=T["eje"], titleColor=T["eje"]
+    ).configure_legend(labelColor=T["texto"], titleColor=T["eje"], orient="bottom")
 
 
 # ----------------------------------------------------------------- 3. comparativo
@@ -270,9 +295,11 @@ with tab3:
             base = alt.Chart(d).encode(x=alt.X("Predicho:N", sort=["Bajo", "Alto"], axis=alt.Axis(labelAngle=0)),
                                        y=alt.Y("Real:N", sort=["Bajo", "Alto"]))
             heat = base.mark_rect(cornerRadius=4).encode(
-                color=alt.Color("pct:Q", scale=alt.Scale(range=["#141C2F", COLORES[BONITO[nombre]]], domain=[0, 1]),
+                color=alt.Color("pct:Q", scale=alt.Scale(range=[T["celda"], COLORES[BONITO[nombre]]], domain=[0, 1]),
                                 legend=None), tooltip=["Real", "Predicho", "n", alt.Tooltip("pct:Q", format=".1%")])
-            txt = base.mark_text(fontSize=15, fontWeight="bold", color="#F4F6FB").encode(text=alt.Text("n:Q", format=","))
+            txt = base.mark_text(fontSize=15, fontWeight="bold").encode(
+                text=alt.Text("n:Q", format=","),
+                color=alt.condition("datum.pct > 0.5", alt.value("#FFFFFF"), alt.value(T["texto"])))
             with col:
                 st.markdown(f"{ICONO[nombre]} **{BONITO[nombre]}**")
                 st.altair_chart(base_chart(heat + txt, 190), width="stretch")
@@ -296,7 +323,7 @@ with tab3:
             color=alt.Color("tipo:N", scale=alt.Scale(domain=["Sin escalar", "Escalado"],
                                                       range=["#F87171", "#A78BFA"]), legend=None),
             tooltip=["Escalado", alt.Tooltip("F1:Q", format=".3f"), alt.Tooltip("AUC:Q", format=".3f")])
-        lbl = ch.mark_text(align="left", dx=4, color="#E5E9F2").encode(text=alt.Text("F1:Q", format=".3f"))
+        lbl = ch.mark_text(align="left", dx=4, color=T["texto"]).encode(text=alt.Text("F1:Q", format=".3f"))
         st.altair_chart(base_chart(ch + lbl, 250), width="stretch")
         st.caption("Sin escalar, las dos variables de matrícula aportan casi toda la distancia euclidiana "
                    "y KNN ignora los indicadores de trayectoria.")
@@ -316,7 +343,7 @@ with tab4:
             y=alt.Y("F1:Q", scale=alt.Scale(domain=[0.35, 0.75]), title="F1"),
             color=alt.Color("Modelo:N", scale=ESCALA, title=None),
             tooltip=["Modelo", alt.Tooltip("Fracción:Q", format=".0%"), alt.Tooltip("F1:Q", format=".3f")])
-        regla = alt.Chart(pd.DataFrame({"x": [0.3]})).mark_rule(strokeDash=[4, 4], color="#93A0B8").encode(x="x:Q")
+        regla = alt.Chart(pd.DataFrame({"x": [0.3]})).mark_rule(strokeDash=[4, 4], color=T["sub"]).encode(x="x:Q")
         st.altair_chart(base_chart(ch + regla, 330), width="stretch")
     with r2, st.container(border=True):
         st.markdown("**:material/grid_on: F1 por escenario de falla**")

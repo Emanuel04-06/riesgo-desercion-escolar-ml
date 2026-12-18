@@ -1,11 +1,18 @@
 [theme]
-base = "dark"
+font = "sans-serif"
+chartCategoricalColors = ["#5B8DEF", "#F5A524", "#A78BFA", "#34D399", "#F87171"]
+
+[theme.dark]
 primaryColor = "#5B8DEF"
 backgroundColor = "#0B1120"
 secondaryBackgroundColor = "#141C2F"
 textColor = "#E5E9F2"
-font = "sans-serif"
-chartCategoricalColors = ["#5B8DEF", "#F5A524", "#A78BFA", "#34D399", "#F87171"]
+
+[theme.light]
+primaryColor = "#2F6FE4"
+backgroundColor = "#F5F7FB"
+secondaryBackgroundColor = "#E8EDF6"
+textColor = "#0F172A"
 
 [client]
 toolbarMode = "minimal"
